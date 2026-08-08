@@ -1,0 +1,25 @@
+# Python Environment
+env
+
+# Terraform Environment
+
+
+# data
+claim_sim/workspace/staging/*
+
+# metadata
+folder_structure.txt
+output.txt
+
+# pycache
+claim_sim/__pycache__
+claim_sim/engine/__pycache__
+claim_sim/generators/__pycache__
+claim_sim/models/__pycache__
+claim_sim/publisher/__pycache__
+claim_sim/storage/__pycache__
+
+#state files
+# 1. Terraform
+terraform/terraform.tfstate
+terraform/.terraform/
